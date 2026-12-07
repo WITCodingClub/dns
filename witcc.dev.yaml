@@ -3,6 +3,7 @@
   - octodns:
       cloudflare:
         auto-ttl: true
+        comment: Worker route club-website (moved off custom domain, P-256 CA fix 2026-12-06)
         proxied: true
     ttl: 300
     type: AAAA
@@ -77,6 +78,7 @@ calendar-site: # lambertl@wit.edu
   octodns:
     cloudflare:
       auto-ttl: true
+      comment: Worker route calendar-home (moved off custom domain, P-256 CA fix 2026-12-06)
       proxied: true
   ttl: 300
   type: AAAA
