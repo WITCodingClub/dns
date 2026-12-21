@@ -92,6 +92,10 @@ cf2024-1._domainkey: # mayonej@wit.edu
   type: TXT
   value: v=DKIM1\; h=sha256\; k=rsa\; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAiweykoi+o48IOGuP7GR3X0MOExCUDY/BCRHoWBnh3rChl7WhdyCxW3jgq1daEjPPqoi7sJvdg5hEQVsgVRQP4DcnQDVjGMbASQtrY4WmB1VebF+RPJB2ECPsEDTpeiI5ZyUAwJaVX7r6bznU67g7LvFq35yIo4sdlmtZGV+i0H4cpYH9+3JJ78km4KXwaf9xUJCWF6nxeD+qG6Fyruw1Qlbds2r85U9dkNDVAS3gioCvELryh1TxKGiVTkg4wqHTyHfWsp7KD3WQHYJn0RyfJJu6YEmL77zonn7p2SRMvTMP3ZEXibnC9gz3nnhR6wcYL8Q7zXypKTMD58bTixDSJwIDAQAB
 
+mail.send:           # TODO owner unknown, added from Cloudflare on 2026-12-21
+  type: CNAME
+  value: send.forge.rmta.net.
+
 resend._domainkey.send: # mayonej@wit.edu
   type: TXT
   value: p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDZ19sRDp3QSyKEFu/ubIu0gTSQ7gHPT4Xv6GiamVy6XnHUPJf3CspAI+jZ/4PvQuo0KCPXgRgjNE2kp0+CiL95g46n5CySEwegvSIKV05EFD7KaOZN6AvGw62Cym7qa27eWn9ObRW/qTD2GIQ77zjirEV1BpZcQZvF40RWvKflnwIDAQAB
